@@ -1,0 +1,2864 @@
+{
+  "info": {
+    "_postman_id": "6a596c85-8cd0-42ab-8965-0c2c3866861a",
+    "name": "Devsu Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "22750432"
+  },
+  "item": [
+    {
+      "name": "PersonClientms",
+      "item": [
+        {
+          "name": "CRUD",
+          "item": [
+            {
+              "name": "List Clients",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Example1",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 18:51:14 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n    {\n        \"id\": 1,\n        \"clientId\": \"CL1\",\n        \"name\": \"Jose Lema\",\n        \"gender\": \"Male\",\n        \"age\": 30,\n        \"identification\": \"123\",\n        \"address\": \"Otavalo sn y principal\",\n        \"phone\": \"098254785\",\n        \"status\": true\n    },\n    {\n        \"id\": 2,\n        \"clientId\": \"CL2\",\n        \"name\": \"Marianela Montalvo\",\n        \"gender\": \"Female\",\n        \"age\": 28,\n        \"identification\": \"456\",\n        \"address\": \"Amazonas y NNUU\",\n        \"phone\": \"097548965\",\n        \"status\": true\n    },\n    {\n        \"id\": 3,\n        \"clientId\": \"CL3\",\n        \"name\": \"Juan Osorio\",\n        \"gender\": \"Male\",\n        \"age\": 35,\n        \"identification\": \"789\",\n        \"address\": \"13 junio y Equinoccial\",\n        \"phone\": \"098874587\",\n        \"status\": true\n    },\n    {\n        \"id\": 4,\n        \"clientId\": \"36849955\",\n        \"name\": \"Adrian Melo\",\n        \"gender\": \"Male\",\n        \"age\": 35,\n        \"identification\": \"123456\",\n        \"address\": \"Calle 5 # 32\",\n        \"phone\": \"50734567839\",\n        \"status\": true\n    }\n]"
+                }
+              ]
+            },
+            {
+              "name": "Create Client",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"name\":\"Adrian Melo\",\"gender\":\"Male\",\"age\":35,\"identification\":\"123456\",\"address\":\"Calle 5 # 32\",\"phone\":\"50734567839\",\"password\":\"pass123456\",\"status\":true}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Example1",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"name\":\"Adrian Melo\",\"gender\":\"Male\",\"age\":35,\"identification\":\"123456\",\"address\":\"Calle 5 # 32\",\"phone\":\"50734567839\",\"password\":\"pass123456\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes"
+                      ]
+                    }
+                  },
+                  "status": "Created",
+                  "code": 201,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 18:50:58 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"id\": 4,\n    \"clientId\": \"36849955\",\n    \"name\": \"Adrian Melo\",\n    \"gender\": \"Male\",\n    \"age\": 35,\n    \"identification\": \"123456\",\n    \"address\": \"Calle 5 # 32\",\n    \"phone\": \"50734567839\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "Get Client by ID",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/4",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "4"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Example1",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/4",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "4"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 18:51:35 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"id\": 4,\n    \"clientId\": \"36849955\",\n    \"name\": \"Adrian Melo\",\n    \"gender\": \"Male\",\n    \"age\": 35,\n    \"identification\": \"123456\",\n    \"address\": \"Calle 5 # 32\",\n    \"phone\": \"50734567839\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "Update Client",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"name\":\"Jose Lema Update\",\"gender\":\"Male\",\"age\":31,\"identification\":\"123\",\"address\":\"Otavalo sn y secundaria\",\"phone\":\"098254785\",\"password\":\"1234\",\"status\":true}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "1"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Example1",
+                  "originalRequest": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"name\":\"Jose Lema Update\",\"gender\":\"Male\",\"age\":31,\"identification\":\"123\",\"address\":\"Otavalo sn y secundaria\",\"phone\":\"098254785\",\"password\":\"1234\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "1"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 18:51:56 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"id\": 1,\n    \"clientId\": \"CL1\",\n    \"name\": \"Jose Lema Update\",\n    \"gender\": \"Male\",\n    \"age\": 31,\n    \"identification\": \"123\",\n    \"address\": \"Otavalo sn y secundaria\",\n    \"phone\": \"098254785\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "Delete Client",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/4",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "4"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Example1",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/4",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "4"
+                      ]
+                    }
+                  },
+                  "status": "No Content",
+                  "code": 204,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 14:58:02 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Errors",
+          "item": [
+            {
+              "name": "Get Client Not Found (404)",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/999",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "999"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Get Client Not Found (404)",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "999"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 19:33:21 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Client not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:33:21.2415529\",\n    \"status\": 404\n}"
+                }
+              ]
+            },
+            {
+              "name": "Update Client Not Found (404)",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"name\":\"Test\",\"gender\":\"Male\",\"age\":25,\"identification\":\"999\",\"address\":\"Test\",\"phone\":\"099999\",\"password\":\"1234\",\"status\":true}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/999",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "999"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Update Client Not Found (404)",
+                  "originalRequest": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"name\":\"Test\",\"gender\":\"Male\",\"age\":25,\"identification\":\"999\",\"address\":\"Test\",\"phone\":\"099999\",\"password\":\"1234\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "999"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 19:36:08 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Client not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:36:08.2144065\",\n    \"status\": 404\n}"
+                }
+              ]
+            },
+            {
+              "name": "Delete Client Not Found (404)",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes/999",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes",
+                    "999"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Delete Client Not Found (404)",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes",
+                        "999"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 19:37:10 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Client not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:37:10.842982\",\n    \"status\": 404\n}"
+                }
+              ]
+            },
+            {
+              "name": "Create Client Missing Fields (400)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"name\":\"Adrian Alvarez\"}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Create Client Missing Fields (400)",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"name\":\"Adrian Alvarez\"}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 19:43:01 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "close"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"details\": {\n        \"password\": \"Password is required\",\n        \"address\": \"Address is required\",\n        \"identification\": \"Identification is required\",\n        \"gender\": \"Gender is required\",\n        \"phone\": \"Phone is required\",\n        \"age\": \"Age is required\",\n        \"status\": \"Status is required\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T14:43:01.9603878\",\n    \"status\": 400\n}"
+                }
+              ]
+            },
+            {
+              "name": "Create Client Negative Age (400)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"name\":\"Adrian Alvarez Gonzzales\",\"gender\":\"Male\",\"age\":-5,\"identification\":\"1234567890\",\"address\":\"calle 123\",\"phone\":\"507638236273\",\"password\":\"pass1234\",\"status\":true}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8081/api/clientes",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8081",
+                  "path": [
+                    "api",
+                    "clientes"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Create Client Negative Age (400)",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"name\":\"Adrian Alvarez Gonzzales\",\"gender\":\"Male\",\"age\":-5,\"identification\":\"1234567890\",\"address\":\"calle 123\",\"phone\":\"507638236273\",\"password\":\"pass1234\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8081/api/clientes",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8081",
+                      "path": [
+                        "api",
+                        "clientes"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 03 Mar 2026 19:44:52 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "close"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"details\": {\n        \"age\": \"Age must be greater than or equal to 0\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T14:44:52.1988311\",\n    \"status\": 400\n}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AccountMovementms",
+      "item": [
+        {
+          "name": "API Account",
+          "item": [
+            {
+              "name": "CRU",
+              "item": [
+                {
+                  "name": "Create Account",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountNumber\":\"98765\",\"accountType\":\"Ahorros\",\"initialBalance\":5000,\"status\":true,\"clientId\":\"CL1\"}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountNumber\":\"98765\",\"accountType\":\"Ahorros\",\"initialBalance\":5000,\"status\":true,\"clientId\":\"CL1\"}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas"
+                          ]
+                        }
+                      },
+                      "status": "Created",
+                      "code": 201,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 18:52:39 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 5,\n    \"accountNumber\": \"98765\",\n    \"accountType\": \"Ahorros\",\n    \"initialBalance\": 5000,\n    \"currentBalance\": 5000,\n    \"status\": true,\n    \"clientId\": \"CL1\"\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Get Accounts",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 18:53:43 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "[\n    {\n        \"id\": 1,\n        \"accountNumber\": \"478758\",\n        \"accountType\": \"Ahorros\",\n        \"initialBalance\": 2000,\n        \"currentBalance\": 2000,\n        \"status\": true,\n        \"clientId\": \"CL1\"\n    },\n    {\n        \"id\": 2,\n        \"accountNumber\": \"225487\",\n        \"accountType\": \"Corriente\",\n        \"initialBalance\": 100,\n        \"currentBalance\": 100,\n        \"status\": true,\n        \"clientId\": \"CL2\"\n    },\n    {\n        \"id\": 3,\n        \"accountNumber\": \"495878\",\n        \"accountType\": \"Ahorros\",\n        \"initialBalance\": 0,\n        \"currentBalance\": 0,\n        \"status\": true,\n        \"clientId\": \"CL3\"\n    },\n    {\n        \"id\": 4,\n        \"accountNumber\": \"496825\",\n        \"accountType\": \"Ahorros\",\n        \"initialBalance\": 540,\n        \"currentBalance\": 540,\n        \"status\": true,\n        \"clientId\": \"CL2\"\n    },\n    {\n        \"id\": 5,\n        \"accountNumber\": \"98765\",\n        \"accountType\": \"Ahorros\",\n        \"initialBalance\": 5000,\n        \"currentBalance\": 5000,\n        \"status\": true,\n        \"clientId\": \"CL1\"\n    }\n]"
+                    }
+                  ]
+                },
+                {
+                  "name": "Get Account by ID",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas/5",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas",
+                        "5"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas/5",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas",
+                            "5"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 18:53:57 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 5,\n    \"accountNumber\": \"98765\",\n    \"accountType\": \"Ahorros\",\n    \"initialBalance\": 5000,\n    \"currentBalance\": 5000,\n    \"status\": true,\n    \"clientId\": \"CL1\"\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Account",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountType\":\"Corriente\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas/5",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas",
+                        "5"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountType\":\"Corriente\",\"status\":true}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas/5",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas",
+                            "5"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:17:07 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 5,\n    \"accountNumber\": \"98765\",\n    \"accountType\": \"Corriente\",\n    \"initialBalance\": 5000,\n    \"currentBalance\": 5000,\n    \"status\": true,\n    \"clientId\": \"CL1\"\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Errors",
+              "item": [
+                {
+                  "name": "Account Not Found (404)",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas",
+                        "999"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Account Not Found (404)",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas/999",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas",
+                            "999"
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:48:25 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Account not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:48:25.8366529\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Account Not Found (404)",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountType\":\"Corriente\",\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas",
+                        "999"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Update Account Not Found (404)",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountType\":\"Corriente\",\"status\":true}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas/999",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas",
+                            "999"
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:48:39 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Account not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:48:39.4927699\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create Account Missing Fields (400)",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountType\":\"Ahorros\"}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Create Account Missing Fields (400)",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountType\":\"Ahorros\"}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:49:14 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"details\": {\n        \"clientId\": \"Client ID is required\",\n        \"initialBalance\": \"Initial balance is required\",\n        \"accountNumber\": \"Account number is required\",\n        \"status\": \"Status is required\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T14:49:14.4885328\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Account Missing Fields (400)",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"status\":true}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/cuentas/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "cuentas",
+                        "1"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Update Account Missing Fields (400)",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"status\":true}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/cuentas/1",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "cuentas",
+                            "1"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:49:33 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"details\": {\n        \"accountType\": \"Account type is required\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T14:49:33.2928252\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "API Movements",
+          "item": [
+            {
+              "name": "CRU",
+              "item": [
+                {
+                  "name": "Get Movements",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 15:42:25 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "[\n    {\n        \"id\": 1,\n        \"date\": \"2026-03-03T10:42:07.101912\",\n        \"movementType\": \"Retiro\",\n        \"amount\": -1300,\n        \"balance\": 3700,\n        \"accountNumber\": \"98765\"\n    }\n]"
+                    }
+                  ]
+                },
+                {
+                  "name": "Get Movement by ID",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "1"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/1",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "1"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 15:42:36 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 1,\n    \"date\": \"2026-03-03T10:42:07.101912\",\n    \"movementType\": \"Retiro\",\n    \"amount\": -1300,\n    \"balance\": 3700,\n    \"accountNumber\": \"98765\"\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Movement",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountNumber\":\"98765\",\"amount\":1200}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "1"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "example 1",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountNumber\":\"98765\",\"movementType\":\"Deposito\",\"amount\":1200}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/1",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "1"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:25:20 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 1,\n    \"date\": \"2026-03-03T14:24:02.722778\",\n    \"movementType\": \"Deposito\",\n    \"amount\": 1200,\n    \"balance\": 6200,\n    \"accountNumber\": \"98765\"\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create Movement",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountNumber\":\"98765\",\"amount\":-1300}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Example1",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountNumber\":\"98765\",\"movementType\":\"Retiro\",\"amount\":-1300}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos"
+                          ]
+                        }
+                      },
+                      "status": "Created",
+                      "code": 201,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 15:42:07 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"id\": 1,\n    \"date\": \"2026-03-03T10:42:07.1019119\",\n    \"movementType\": \"Retiro\",\n    \"amount\": -1300,\n    \"balance\": 3700,\n    \"accountNumber\": \"98765\"\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Errors",
+              "item": [
+                {
+                  "name": "Movement Not Found (404)",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "999"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Movement Not Found (404)",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/999",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "999"
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:53:22 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Movement not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:53:22.2371113\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Movement Not Found (404)",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"movementType\":\"Retiro\",\"amount\":-100}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/999",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "999"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Update Movement Not Found (404)",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"movementType\":\"Retiro\",\"amount\":-100}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/999",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "999"
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:53:46 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Movement not found with id: 999\",\n    \"timestamp\": \"2026-03-03T14:53:46.6010859\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create Movement Account Not Found (404)",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountNumber\":\"0\",\"amount\":-100}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Create Movement Account Not Found (404)",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountNumber\":\"0\",\"movementType\":\"Retiro\",\"amount\":-100}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos"
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 19:59:18 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Account not found with number: 0\",\n    \"timestamp\": \"2026-03-03T14:59:18.8516206\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create Movement Insufficient Balance (400)",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"accountNumber\":\"495878\",\"amount\":-100}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Create Movement Insufficient Balance (400)",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"accountNumber\":\"495878\",\"movementType\":\"Retiro\",\"amount\":-100}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 20:00:20 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Bad Request\",\n    \"message\": \"Saldo no disponible\",\n    \"timestamp\": \"2026-03-03T15:00:20.9836881\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Create Movement Missing Fields (400)",
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"amount\":-100}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Create Movement Missing Fields (400)",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"amount\":-100}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 20:01:46 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"details\": {\n        \"movementType\": \"Movement type is required\",\n        \"accountNumber\": \"Account number is required\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T15:01:46.0575679\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Movement Missing Fields (400)",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "1"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Update Movement Missing Fields (400)",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"amount\":-100}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/1",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "1"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 20:02:09 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"details\": {\n        \"movementType\": \"Movement type is required\"\n    },\n    \"error\": \"Validation Failed\",\n    \"timestamp\": \"2026-03-03T15:02:09.5466764\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Update Movement Insufficiente Balance (400)",
+                  "request": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\"amount\":-10000}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8080/api/movimientos/1",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "movimientos",
+                        "1"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Update Movement Insufficiente Balance (400)",
+                      "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\"movementType\":\"Retiro\",\"amount\":-10000}",
+                          "options": {
+                            "raw": {
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "http://localhost:8080/api/movimientos/1",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "movimientos",
+                            "1"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Tue, 03 Mar 2026 20:12:39 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Bad Request\",\n    \"message\": \"Saldo no disponible\",\n    \"timestamp\": \"2026-03-03T15:12:39.3567962\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "API Report",
+          "item": [
+            {
+              "name": "Report",
+              "item": [
+                {
+                  "name": "Get Report",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/reportes?cliente=CL2&fechaDesde=2026-03-01&fechaHasta=2026-03-31",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "reportes"
+                      ],
+                      "query": [
+                        {
+                          "key": "cliente",
+                          "value": "CL2"
+                        },
+                        {
+                          "key": "fechaDesde",
+                          "value": "2026-03-01"
+                        },
+                        {
+                          "key": "fechaHasta",
+                          "value": "2026-03-31"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Get Report",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/reportes?cliente=CL2&fechaDesde=2026-03-01&fechaHasta=2026-03-31",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "reportes"
+                          ],
+                          "query": [
+                            {
+                              "key": "cliente",
+                              "value": "CL2"
+                            },
+                            {
+                              "key": "fechaDesde",
+                              "value": "2026-03-01"
+                            },
+                            {
+                              "key": "fechaHasta",
+                              "value": "2026-03-31"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Wed, 04 Mar 2026 00:13:24 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "[\n    {\n        \"date\": \"2026-03-03T19:13:14.052699\",\n        \"client\": \"Marianela Montalvo\",\n        \"accountNumber\": \"225487\",\n        \"accountType\": \"Corriente\",\n        \"initialBalance\": 100,\n        \"status\": true,\n        \"movement\": 600,\n        \"availableBalance\": 700\n    },\n    {\n        \"date\": \"2026-03-03T19:13:22.095414\",\n        \"client\": \"Marianela Montalvo\",\n        \"accountNumber\": \"496825\",\n        \"accountType\": \"Ahorros\",\n        \"initialBalance\": 540,\n        \"status\": true,\n        \"movement\": -540,\n        \"availableBalance\": 0\n    }\n]"
+                    }
+                  ]
+                },
+                {
+                  "name": "Get Report No Movements in Range",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/reportes?cliente=CL1&fechaDesde=2020-01-01&fechaHasta=2020-01-31",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "reportes"
+                      ],
+                      "query": [
+                        {
+                          "key": "cliente",
+                          "value": "CL1"
+                        },
+                        {
+                          "key": "fechaDesde",
+                          "value": "2020-01-01"
+                        },
+                        {
+                          "key": "fechaHasta",
+                          "value": "2020-01-31"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Get Report No Movements in Range",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/reportes?cliente=CL1&fechaDesde=2020-01-01&fechaHasta=2020-01-31",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "reportes"
+                          ],
+                          "query": [
+                            {
+                              "key": "cliente",
+                              "value": "CL1"
+                            },
+                            {
+                              "key": "fechaDesde",
+                              "value": "2020-01-01"
+                            },
+                            {
+                              "key": "fechaHasta",
+                              "value": "2020-01-31"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Wed, 04 Mar 2026 15:22:44 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "[]"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Errors",
+              "item": [
+                {
+                  "name": "Get Report Client Not Found (404)",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/reportes?cliente=CL99&fechaDesde=2026-03-01&fechaHasta=2026-03-31",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "reportes"
+                      ],
+                      "query": [
+                        {
+                          "key": "cliente",
+                          "value": "CL99"
+                        },
+                        {
+                          "key": "fechaDesde",
+                          "value": "2026-03-01"
+                        },
+                        {
+                          "key": "fechaHasta",
+                          "value": "2026-03-31"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Get Report Client Not Found",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/reportes?cliente=CL99&fechaDesde=2026-03-01&fechaHasta=2026-03-31",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "reportes"
+                          ],
+                          "query": [
+                            {
+                              "key": "cliente",
+                              "value": "CL99"
+                            },
+                            {
+                              "key": "fechaDesde",
+                              "value": "2026-03-01"
+                            },
+                            {
+                              "key": "fechaHasta",
+                              "value": "2026-03-31"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "Not Found",
+                      "code": 404,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Wed, 04 Mar 2026 15:20:43 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"Client not found with clientId: CL99\",\n    \"timestamp\": \"2026-03-04T10:20:43.4796928\",\n    \"status\": 404\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "Get Report Missing Parameters (400)",
+                  "request": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8080/api/reportes",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8080",
+                      "path": [
+                        "api",
+                        "reportes"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "Get Report Missing Parameters",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                          "raw": "http://localhost:8080/api/reportes",
+                          "protocol": "http",
+                          "host": [
+                            "localhost"
+                          ],
+                          "port": "8080",
+                          "path": [
+                            "api",
+                            "reportes"
+                          ]
+                        }
+                      },
+                      "status": "Bad Request",
+                      "code": 400,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Transfer-Encoding",
+                          "value": "chunked"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Wed, 04 Mar 2026 15:29:40 GMT"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "close"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"error\": \"Bad Request\",\n    \"message\": \"Required request parameter 'cliente' for method parameter type String is not present\",\n    \"timestamp\": \"2026-03-04T10:29:40.2138332\",\n    \"status\": 400\n}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
